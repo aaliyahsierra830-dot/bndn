@@ -10,7 +10,7 @@ const PORT = process.env.PORT || 3000;
 
 const allowedOrigins = [
   'http://127.0.0.1:5000',
-  'https://boisterous-queijadas-409afa.netlify.app',
+  'https://walt3r.netlify.app',
   'https://opus3.netlify.app',
   'https://d1ana.netlify.app',
   'https://whyte.netlify.app',
