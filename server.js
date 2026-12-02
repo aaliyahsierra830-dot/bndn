@@ -15,7 +15,7 @@ const allowedOrigins = [
   'https://d1ana.netlify.app',
   'https://whyte.netlify.app',
   'https://scottty.netlify.app',
-  'https://jhvnb.vercel.app',
+  'https://import-production-d2c7f116.up.railway.app',
    // add all your trusted frontends here
 ];
 
